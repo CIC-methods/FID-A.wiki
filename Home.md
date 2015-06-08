@@ -1,4 +1,4 @@
-# Welcome to the FID-A wiki!
+# Welcome to the FID-A wiki!!
 
 Thank you for using the FID Appliance (FID-A) toolkit for processing and simulation of in vivo magnetic resonance spectroscopy data.  I hope that you find this toolbox to be helpful to your MRS work.  I also hope that you find the software to be well-documented and easy-to-use.  
 
